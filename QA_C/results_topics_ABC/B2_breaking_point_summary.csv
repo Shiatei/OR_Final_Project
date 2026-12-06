@@ -1,0 +1,5 @@
+﻿scenario,maxA6MeetingDeadline,maxIncreasePct,dayAtThatA6,firstA6MissingDeadline,firstMissVerdict
+S0,168.0,140,30,182.0,misses (proven)
+S1,182.0,160,30,196.0,misses (proven)
+S2,238.0,240,29,252.0,misses (proven)
+S3,266.0,280,30,280.0,misses (proven)

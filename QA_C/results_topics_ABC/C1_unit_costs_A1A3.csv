@@ -1,0 +1,6 @@
+﻿source for A1-A3 work,NT$ per std person-hour (cheaper case),NT$ per std person-hour (dearer case)
+local K1 overtime (eff 1.0),226.1,282.2
+external K1 (eff 1.0): with 4 h OT / afternoon only,276.7,306.7
+local K2 cross-trade overtime (eff 0.5),665.0,830.0
+local K3 cross-trade overtime (eff 0.5),1117.2,1394.4
+local engineer overtime on A1/A2 (eff 0.5),665.0,830.0

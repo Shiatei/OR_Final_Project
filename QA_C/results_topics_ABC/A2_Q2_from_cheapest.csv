@@ -1,0 +1,5 @@
+﻿scenario,cheapestHours,cheapestDay,shortestHours,cut1Block,cut2Hours,cut1Day,lastDayCrashCost,lastDayNetSaving
+S0,238,20,236,6656.6,6821.6,infeasible,16657.8,21582.2
+S1,214,18,214,infeasible,infeasible,infeasible,27970.2,10269.8
+S2,226,19,226,infeasible,infeasible,infeasible,16457.8,21782.2
+S3,214,18,212,11661.8,11826.8,infeasible,16457.8,21782.2

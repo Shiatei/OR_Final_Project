@@ -1,0 +1,21 @@
+﻿scenario,kind,step,fromDay,toDay,fromHours,toHours,hoursCut,crashCost,crashCostPerHour,totalCostChange,note
+S0,day,Day 23 -> Day 22,23,22,274,262,12,6650.0,554.2,-31590.0,1 fewer paid day; total cost falls
+S0,day,Day 22 -> Day 21,22,21,262,250,12,9881.8,823.5,-28358.2,1 fewer paid day; total cost falls
+S0,day,Day 21 -> Day 20,21,20,250,238,12,16657.8,1388.1,-21582.2,1 fewer paid day; total cost falls
+S0,block,238 h -> 237 h,20,20,238,237,1,6656.6,6656.6,6656.6,same day: no payroll saved; total cost rises
+S0,block,237 h -> 236 h,20,20,237,236,1,165.0,165.0,165.0,same day: no payroll saved; total cost rises
+S0,infeasible,earlier than 236 h,20,,236,,,,,,infeasible: shortest finish (Model A) reached
+S1,day,Day 21 -> Day 20,21,20,250,238,12,6650.0,554.2,-31590.0,1 fewer paid day; total cost falls
+S1,day,Day 20 -> Day 19,20,19,238,226,12,16657.8,1388.1,-21582.2,1 fewer paid day; total cost falls
+S1,day,Day 19 -> Day 18,19,18,226,214,12,27970.2,2330.9,-10269.8,1 fewer paid day; total cost falls
+S1,infeasible,earlier than 214 h,18,,214,,,,,,infeasible: shortest finish (Model A) reached
+S2,day,Day 22 -> Day 21,22,21,262,250,12,8225.2,685.4,-30014.8,1 fewer paid day; total cost falls
+S2,day,Day 21 -> Day 20,21,20,250,238,12,11034.2,919.5,-27205.8,1 fewer paid day; total cost falls
+S2,day,Day 20 -> Day 19,20,19,238,226,12,16457.8,1371.5,-21782.2,1 fewer paid day; total cost falls
+S2,infeasible,earlier than 226 h,19,,226,,,,,,infeasible: shortest finish (Model A) reached
+S3,day,Day 21 -> Day 20,21,20,250,238,12,6650.0,554.2,-31590.0,1 fewer paid day; total cost falls
+S3,day,Day 20 -> Day 19,20,19,238,226,12,11270.8,939.2,-26969.2,1 fewer paid day; total cost falls
+S3,day,Day 19 -> Day 18,19,18,226,214,12,16457.8,1371.5,-21782.2,1 fewer paid day; total cost falls
+S3,block,214 h -> 213 h,18,18,214,213,1,11661.8,11661.8,11661.8,same day: no payroll saved; total cost rises
+S3,block,213 h -> 212 h,18,18,213,212,1,165.0,165.0,165.0,same day: no payroll saved; total cost rises
+S3,infeasible,earlier than 212 h,18,,212,,,,,,infeasible: shortest finish (Model A) reached
