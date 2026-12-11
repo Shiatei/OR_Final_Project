@@ -1,0 +1,30 @@
+兩款素材均由原作者以 CC0 1.0 釋出
+授權 https://creativecommons.org/publicdomain/zero/1.0/
+
+A3 遷移臨時管線
+作者 Kuutti Siitonen（Poly Haven）
+來源 https://polyhaven.com/a/modular_pipes
+原始套件為 CC0 1.0，1K glTF 與貼圖收在 PolyHaven_modular_pipes_1k.zip。
+A3_temporary_pipe_relocation.blend 選用約 Ø60 mm 的直管與偏移彎管作為動畫示意，已內嵌貼圖。
+
+A5 履帶式挖土機
+作者 tevy
+來源 https://tevy.dev/models/excavator
+原始 GLB 保留在 Original_GLB。Blender 版已轉換貼圖並改作雙顎抓斗，用於連續壁開挖示意。A5_excavator_with_operator.blend 另加入駕駛艙內的 K3 工人與抓斗開合。
+
+A7 履帶吊車
+作者 Mint
+來源 https://mint.gg/free-3d-models/crawler-crane
+Blender 版加入吊索與直立鋼筋籠，用於吊掛示意。A7_crawler_crane_animated.blend 另含下放動作。
+
+A8 預拌混凝土車
+作者 Mint
+來源 https://mint.gg/free-3d-models/cement-mixer-truck
+A8_muted_mixer_pour_animated.blend 改用低飽和車漆，加入料斗、導管與澆置剖面動畫。
+
+上層的 .blend 檔已包入貼圖，可以直接開啟。
+
+工人角色
+作者 KernelCAD
+來源 https://kernelcad.com/catalog/characters/worker-npc/
+原始工人採 CC0 1.0。應用同一模型製作基礎工、鋼筋工、抓掘工與工程師四種造型。
